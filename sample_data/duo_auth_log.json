@@ -1,0 +1,4266 @@
+{
+ "response": {
+  "authlogs": [
+   {
+    "txid": "389bc3dc-ee3a-b808-b898-a70cc9d35f16",
+    "isotimestamp": "2026-12-18T03:55:00+00:00",
+    "timestamp": 1797566100,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.reddy@corp.example",
+    "user": {
+     "name": "bhavya.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.3",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3554ada8-7ae8-5484-eb7f-1414f6de2fbe",
+    "isotimestamp": "2026-12-18T04:03:00+00:00",
+    "timestamp": 1797566580,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.reddy@corp.example",
+    "user": {
+     "name": "divya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "df79c9ee-f755-edba-5c1a-7c01dbb8d36b",
+    "isotimestamp": "2026-12-18T04:12:00+00:00",
+    "timestamp": 1797567120,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "farhan.reddy@corp.example",
+    "user": {
+     "name": "farhan.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.7",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "be5c3931-9d89-2098-2d3f-e2973ae46155",
+    "isotimestamp": "2026-12-18T04:18:00+00:00",
+    "timestamp": 1797567480,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.reddy@corp.example",
+    "user": {
+     "name": "harsh.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.9",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "88bba317-5b6e-48b0-85e9-251c1b3a953c",
+    "isotimestamp": "2026-12-18T03:47:00+00:00",
+    "timestamp": 1797565620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "kavya.reddy@corp.example",
+    "user": {
+     "name": "kavya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b51cecef-3e5b-cce6-cd2f-4934efc46c08",
+    "isotimestamp": "2026-12-18T04:45:00+00:00",
+    "timestamp": 1797569100,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.reddy@corp.example",
+    "user": {
+     "name": "laksh.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.13",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "88122e14-0fc0-5531-0b43-b6dd001a2fd3",
+    "isotimestamp": "2026-12-18T04:47:00+00:00",
+    "timestamp": 1797569220,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.reddy@corp.example",
+    "user": {
+     "name": "pooja.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.17",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "9bab5340-84ac-8fe6-3313-a10169c60d1b",
+    "isotimestamp": "2026-12-18T03:51:00+00:00",
+    "timestamp": 1797565860,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "sana.reddy@corp.example",
+    "user": {
+     "name": "sana.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.19",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "39d7c140-2ce6-78fe-73d6-3426a7d0e597",
+    "isotimestamp": "2026-12-18T04:32:00+00:00",
+    "timestamp": 1797568320,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "uma.reddy@corp.example",
+    "user": {
+     "name": "uma.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.21",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e42af0ad-88ad-4972-d1ce-e715f45eaf1c",
+    "isotimestamp": "2026-12-18T03:36:00+00:00",
+    "timestamp": 1797564960,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "farhan.nair@corp.example",
+    "user": {
+     "name": "farhan.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.31",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "5221cbda-e90b-a887-5e36-d760c285a8c6",
+    "isotimestamp": "2026-12-18T04:08:00+00:00",
+    "timestamp": 1797566880,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "isha.nair@corp.example",
+    "user": {
+     "name": "isha.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "58c6aeea-192a-2829-c5e5-064184c46f72",
+    "isotimestamp": "2026-12-18T04:48:00+00:00",
+    "timestamp": 1797569280,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.nair@corp.example",
+    "user": {
+     "name": "jatin.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "33b893a5-8607-bfbf-0055-22936fa176ac",
+    "isotimestamp": "2026-12-18T03:37:00+00:00",
+    "timestamp": 1797565020,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "kavya.nair@corp.example",
+    "user": {
+     "name": "kavya.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.36",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a2f3bd5d-f04f-6294-1c23-edee2a7147ea",
+    "isotimestamp": "2026-12-18T04:36:00+00:00",
+    "timestamp": 1797568560,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "mohan.nair@corp.example",
+    "user": {
+     "name": "mohan.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e3f1bdf6-e44f-bd3e-6504-7845edb27a0f",
+    "isotimestamp": "2026-12-18T04:33:00+00:00",
+    "timestamp": 1797568380,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.nair@corp.example",
+    "user": {
+     "name": "nisha.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.39",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "94447857-41d8-b452-c5ff-d933b0665350",
+    "isotimestamp": "2026-12-18T04:37:00+00:00",
+    "timestamp": 1797568620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "sana.nair@corp.example",
+    "user": {
+     "name": "sana.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.43",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "307438e6-f4ae-dd02-53fc-ba583c787566",
+    "isotimestamp": "2026-12-18T04:50:00+00:00",
+    "timestamp": 1797569400,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "uma.nair@corp.example",
+    "user": {
+     "name": "uma.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.45",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "dab53738-6626-3f9f-033a-e33008afbded",
+    "isotimestamp": "2026-12-18T04:26:00+00:00",
+    "timestamp": 1797567960,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.nair@corp.example",
+    "user": {
+     "name": "yash.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.47",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "5021b420-6eba-35e0-7432-f79d1fcc9634",
+    "isotimestamp": "2026-12-18T04:54:00+00:00",
+    "timestamp": 1797569640,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "asha.patel@corp.example",
+    "user": {
+     "name": "asha.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.50",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "7487a00c-7b95-1593-6c6f-ba96d974fec5",
+    "isotimestamp": "2026-12-18T05:00:00+00:00",
+    "timestamp": 1797570000,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.patel@corp.example",
+    "user": {
+     "name": "bhavya.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.51",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "f980aae3-e87f-44b1-7d66-2a32d4f58692",
+    "isotimestamp": "2026-12-18T04:37:00+00:00",
+    "timestamp": 1797568620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.patel@corp.example",
+    "user": {
+     "name": "divya.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.53",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "61c00cbe-463c-4650-40a1-11b90e7e8994",
+    "isotimestamp": "2026-12-18T04:58:00+00:00",
+    "timestamp": 1797569880,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.patel@corp.example",
+    "user": {
+     "name": "harsh.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.57",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "6685b4b8-bdd1-04d7-4db1-df9339741156",
+    "isotimestamp": "2026-12-18T03:32:00+00:00",
+    "timestamp": 1797564720,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "isha.patel@corp.example",
+    "user": {
+     "name": "isha.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.58",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4475ee53-3aff-076f-d9c5-7c3cc89994cc",
+    "isotimestamp": "2026-12-18T04:23:00+00:00",
+    "timestamp": 1797567780,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "mohan.patel@corp.example",
+    "user": {
+     "name": "mohan.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.62",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "248a1edf-9417-bb43-19fc-afba9bb308bd",
+    "isotimestamp": "2026-12-18T04:15:00+00:00",
+    "timestamp": 1797567300,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.patel@corp.example",
+    "user": {
+     "name": "rahul.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.66",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3bf2f108-6b46-159a-43b5-e6701e50f134",
+    "isotimestamp": "2026-12-18T04:34:00+00:00",
+    "timestamp": 1797568440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "uma.patel@corp.example",
+    "user": {
+     "name": "uma.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "dce58d7d-997f-7df0-8a1f-78832a244cae",
+    "isotimestamp": "2026-12-18T04:31:00+00:00",
+    "timestamp": 1797568260,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.patel@corp.example",
+    "user": {
+     "name": "varun.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.70",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "f5eac4c1-fffc-bff7-6b37-94136d0227c2",
+    "isotimestamp": "2026-12-18T03:51:00+00:00",
+    "timestamp": 1797565860,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.patel@corp.example",
+    "user": {
+     "name": "yash.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.71",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "dc97b77e-182e-e0e5-56ae-eb42207c9f6c",
+    "isotimestamp": "2026-12-18T03:43:00+00:00",
+    "timestamp": 1797565380,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "aarav.khan@corp.example",
+    "user": {
+     "name": "aarav.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "d3a43d90-0d7f-139b-8dd4-c0f740670507",
+    "isotimestamp": "2026-12-18T04:14:00+00:00",
+    "timestamp": 1797567240,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "asha.khan@corp.example",
+    "user": {
+     "name": "asha.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.74",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "cabd4f53-7e00-5bd9-a791-3051341aa3ee",
+    "isotimestamp": "2026-12-18T04:16:00+00:00",
+    "timestamp": 1797567360,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.khan@corp.example",
+    "user": {
+     "name": "bhavya.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.75",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e9f0ef41-ef11-5a1b-940a-1624a44ab3ad",
+    "isotimestamp": "2026-12-18T04:42:00+00:00",
+    "timestamp": 1797568920,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.khan@corp.example",
+    "user": {
+     "name": "jatin.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.83",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "9807633c-631b-cb09-ae12-0a3c039e0d8b",
+    "isotimestamp": "2026-12-18T03:36:00+00:00",
+    "timestamp": 1797564960,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.khan@corp.example",
+    "user": {
+     "name": "laksh.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.85",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "03f9c73e-a07c-30a8-26da-053ee551550e",
+    "isotimestamp": "2026-12-18T04:55:00+00:00",
+    "timestamp": 1797569700,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "mohan.khan@corp.example",
+    "user": {
+     "name": "mohan.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.86",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "91a94fac-b827-63ba-4683-9f5b048d09c8",
+    "isotimestamp": "2026-12-18T03:32:00+00:00",
+    "timestamp": 1797564720,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.khan@corp.example",
+    "user": {
+     "name": "nisha.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4ad9f598-5579-85e0-911a-e38dc13897b4",
+    "isotimestamp": "2026-12-18T03:51:00+00:00",
+    "timestamp": 1797565860,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.khan@corp.example",
+    "user": {
+     "name": "zoya.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "8c3fc5e6-ce99-b522-cc19-393dd9e71957",
+    "isotimestamp": "2026-12-17T03:36:00+00:00",
+    "timestamp": 1797478560,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.reddy@corp.example",
+    "user": {
+     "name": "divya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "628da935-caaa-8e50-0266-0c0ac04a4a4c",
+    "isotimestamp": "2026-12-17T04:00:00+00:00",
+    "timestamp": 1797480000,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "farhan.reddy@corp.example",
+    "user": {
+     "name": "farhan.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.7",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "93ef0704-5ce2-2657-4a30-189bb378f0cb",
+    "isotimestamp": "2026-12-17T04:37:00+00:00",
+    "timestamp": 1797482220,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.reddy@corp.example",
+    "user": {
+     "name": "harsh.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.9",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "76a399f8-a1fb-68f1-5f25-a7fe1b2a9134",
+    "isotimestamp": "2026-12-17T04:22:00+00:00",
+    "timestamp": 1797481320,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "isha.reddy@corp.example",
+    "user": {
+     "name": "isha.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.10",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "90c2ed6d-ddb7-9513-deea-d1d3fd8b289c",
+    "isotimestamp": "2026-12-17T03:50:00+00:00",
+    "timestamp": 1797479400,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.reddy@corp.example",
+    "user": {
+     "name": "jatin.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.11",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "dee406e8-5ea0-49a4-8eb0-78c808e9500c",
+    "isotimestamp": "2026-12-17T03:47:00+00:00",
+    "timestamp": 1797479220,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.reddy@corp.example",
+    "user": {
+     "name": "laksh.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.13",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "8d869707-e71a-eba5-0f2c-c3465a1d6349",
+    "isotimestamp": "2026-12-17T03:51:00+00:00",
+    "timestamp": 1797479460,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.reddy@corp.example",
+    "user": {
+     "name": "om.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "017aa281-c144-73ca-5153-a4e325117412",
+    "isotimestamp": "2026-12-17T03:37:00+00:00",
+    "timestamp": 1797478620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.reddy@corp.example",
+    "user": {
+     "name": "pooja.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.17",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "5ffee55e-1fc7-df73-63da-317741cb712f",
+    "isotimestamp": "2026-12-17T04:57:00+00:00",
+    "timestamp": 1797483420,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.reddy@corp.example",
+    "user": {
+     "name": "rahul.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "1d98a474-7a3f-f311-3bdf-ae68d2b41d4f",
+    "isotimestamp": "2026-12-17T03:43:00+00:00",
+    "timestamp": 1797478980,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.reddy@corp.example",
+    "user": {
+     "name": "varun.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "6b134907-4432-9463-263e-8db3dee7b644",
+    "isotimestamp": "2026-12-17T03:49:00+00:00",
+    "timestamp": 1797479340,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.reddy@corp.example",
+    "user": {
+     "name": "yash.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.23",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "7b80f213-e736-0861-74c8-847b516cd45d",
+    "isotimestamp": "2026-12-17T03:50:00+00:00",
+    "timestamp": 1797479400,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.reddy@corp.example",
+    "user": {
+     "name": "zoya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "f87fcf8e-339d-7cf8-c13d-e7cf41febb34",
+    "isotimestamp": "2026-12-17T03:38:00+00:00",
+    "timestamp": 1797478680,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "asha.nair@corp.example",
+    "user": {
+     "name": "asha.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4b246aa0-fa81-1b6d-b9fa-20fbd51321ff",
+    "isotimestamp": "2026-12-17T04:04:00+00:00",
+    "timestamp": 1797480240,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.nair@corp.example",
+    "user": {
+     "name": "bhavya.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "bb933a15-b136-d5fb-10d1-68240291be02",
+    "isotimestamp": "2026-12-17T03:53:00+00:00",
+    "timestamp": 1797479580,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "gita.nair@corp.example",
+    "user": {
+     "name": "gita.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.32",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "c352b37e-e903-e9cd-68d6-174303f43676",
+    "isotimestamp": "2026-12-17T03:38:00+00:00",
+    "timestamp": 1797478680,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.nair@corp.example",
+    "user": {
+     "name": "harsh.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "522baa45-e99c-7e50-dd8f-90d5d47dd7c2",
+    "isotimestamp": "2026-12-17T03:31:00+00:00",
+    "timestamp": 1797478260,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.nair@corp.example",
+    "user": {
+     "name": "jatin.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "cdf3da53-87cf-894b-0690-76ac83688d07",
+    "isotimestamp": "2026-12-17T04:19:00+00:00",
+    "timestamp": 1797481140,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "kavya.nair@corp.example",
+    "user": {
+     "name": "kavya.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.36",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "04fac06e-07b2-e68a-f492-1539d130fbbe",
+    "isotimestamp": "2026-12-17T03:33:00+00:00",
+    "timestamp": 1797478380,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.nair@corp.example",
+    "user": {
+     "name": "laksh.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "230f757d-e26a-86b8-67d8-b64c1f1d7202",
+    "isotimestamp": "2026-12-17T03:53:00+00:00",
+    "timestamp": 1797479580,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3d895a43-6694-b89e-56ab-1e515cfe42a6",
+    "isotimestamp": "2026-12-17T04:59:00+00:00",
+    "timestamp": 1797483540,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "tarun.nair@corp.example",
+    "user": {
+     "name": "tarun.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "11bb4cbe-2fff-b94b-87e2-66361be917e5",
+    "isotimestamp": "2026-12-17T03:49:00+00:00",
+    "timestamp": 1797479340,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.nair@corp.example",
+    "user": {
+     "name": "varun.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.46",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "f36bf211-3c95-3f5d-6f06-6429037fb23b",
+    "isotimestamp": "2026-12-17T04:50:00+00:00",
+    "timestamp": 1797483000,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "aarav.patel@corp.example",
+    "user": {
+     "name": "aarav.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.49",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "70a25794-25fe-05ea-ee92-b44588a92e3c",
+    "isotimestamp": "2026-12-17T03:52:00+00:00",
+    "timestamp": 1797479520,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "chetan.patel@corp.example",
+    "user": {
+     "name": "chetan.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.52",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "ec97d7e1-030a-7221-657e-08bc95ef5783",
+    "isotimestamp": "2026-12-17T04:31:00+00:00",
+    "timestamp": 1797481860,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.patel@corp.example",
+    "user": {
+     "name": "harsh.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.57",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "8d16c274-2897-d372-0593-c11ac5aa385e",
+    "isotimestamp": "2026-12-17T04:01:00+00:00",
+    "timestamp": 1797480060,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "isha.patel@corp.example",
+    "user": {
+     "name": "isha.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.58",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "ad7b13d5-f594-ff78-fd43-345c39a48c48",
+    "isotimestamp": "2026-12-17T04:27:00+00:00",
+    "timestamp": 1797481620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "kavya.patel@corp.example",
+    "user": {
+     "name": "kavya.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.60",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "926be728-fe30-4b6f-f676-49bc65c220e7",
+    "isotimestamp": "2026-12-17T05:01:00+00:00",
+    "timestamp": 1797483660,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.patel@corp.example",
+    "user": {
+     "name": "nisha.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "6403e571-5a5b-2c16-4afc-bac65a453866",
+    "isotimestamp": "2026-12-17T04:06:00+00:00",
+    "timestamp": 1797480360,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.patel@corp.example",
+    "user": {
+     "name": "pooja.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4dd5169a-8970-978f-2f28-7d984cce4a50",
+    "isotimestamp": "2026-12-17T04:47:00+00:00",
+    "timestamp": 1797482820,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.patel@corp.example",
+    "user": {
+     "name": "rahul.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.66",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "7f51800b-e559-29b1-909f-8ff141ad2c8b",
+    "isotimestamp": "2026-12-17T04:02:00+00:00",
+    "timestamp": 1797480120,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "tarun.patel@corp.example",
+    "user": {
+     "name": "tarun.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.68",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e62ee61c-9fe6-0efb-c46f-9c9a70ae8c01",
+    "isotimestamp": "2026-12-17T04:22:00+00:00",
+    "timestamp": 1797481320,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.patel@corp.example",
+    "user": {
+     "name": "zoya.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.72",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "90a0aad5-a14e-1d71-0f67-4b812eb26aa7",
+    "isotimestamp": "2026-12-17T04:24:00+00:00",
+    "timestamp": 1797481440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.khan@corp.example",
+    "user": {
+     "name": "bhavya.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.75",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "7d8c9a18-85c2-3dcf-f2a5-65ea2ba83bac",
+    "isotimestamp": "2026-12-17T04:23:00+00:00",
+    "timestamp": 1797481380,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "farhan.khan@corp.example",
+    "user": {
+     "name": "farhan.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.79",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4683beba-5a95-92b1-3cfe-cc85b7283ccb",
+    "isotimestamp": "2026-12-17T04:49:00+00:00",
+    "timestamp": 1797482940,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "gita.khan@corp.example",
+    "user": {
+     "name": "gita.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.80",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "dacea33c-9645-73f5-ee4a-6e5528ce935c",
+    "isotimestamp": "2026-12-17T04:21:00+00:00",
+    "timestamp": 1797481260,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.khan@corp.example",
+    "user": {
+     "name": "jatin.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.83",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "caf21612-05bd-be37-7c00-f4aeb636d53e",
+    "isotimestamp": "2026-12-17T03:39:00+00:00",
+    "timestamp": 1797478740,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.khan@corp.example",
+    "user": {
+     "name": "laksh.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.85",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "88a3df20-55c3-8305-1d69-311d5ce96511",
+    "isotimestamp": "2026-12-17T03:42:00+00:00",
+    "timestamp": 1797478920,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "mohan.khan@corp.example",
+    "user": {
+     "name": "mohan.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.86",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "28c2c5f3-3d7c-b9cb-ce10-861dcb811a3c",
+    "isotimestamp": "2026-12-17T03:47:00+00:00",
+    "timestamp": 1797479220,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.khan@corp.example",
+    "user": {
+     "name": "pooja.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.89",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "c5910954-bc66-7413-4539-884cda135667",
+    "isotimestamp": "2026-12-17T04:22:00+00:00",
+    "timestamp": 1797481320,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "tarun.khan@corp.example",
+    "user": {
+     "name": "tarun.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.92",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e8af2d6b-d828-30a6-6743-ca595b1c2724",
+    "isotimestamp": "2026-12-17T03:55:00+00:00",
+    "timestamp": 1797479700,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.khan@corp.example",
+    "user": {
+     "name": "yash.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.95",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "59f7412d-b0e2-5386-a9e2-612ecca4e513",
+    "isotimestamp": "2026-12-17T04:51:00+00:00",
+    "timestamp": 1797483060,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.khan@corp.example",
+    "user": {
+     "name": "zoya.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "7f75d5c2-91f6-59b6-3a47-9870d6e733f8",
+    "isotimestamp": "2026-12-16T04:09:00+00:00",
+    "timestamp": 1797394140,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "chetan.reddy@corp.example",
+    "user": {
+     "name": "chetan.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "518c959f-ca9b-a76d-0981-67711c76c5bb",
+    "isotimestamp": "2026-12-16T04:07:00+00:00",
+    "timestamp": 1797394020,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "esha.reddy@corp.example",
+    "user": {
+     "name": "esha.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.6",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a3344d41-c7e6-7012-f82b-89f329e7fe61",
+    "isotimestamp": "2026-12-16T03:47:00+00:00",
+    "timestamp": 1797392820,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "isha.reddy@corp.example",
+    "user": {
+     "name": "isha.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.10",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4ca3a936-b2b3-65fd-59f9-59aba412a64c",
+    "isotimestamp": "2026-12-16T04:33:00+00:00",
+    "timestamp": 1797395580,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.reddy@corp.example",
+    "user": {
+     "name": "laksh.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.13",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "157f2cc4-7c4b-5b86-c01d-342bfad5cbf0",
+    "isotimestamp": "2026-12-16T04:27:00+00:00",
+    "timestamp": 1797395220,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "sana.reddy@corp.example",
+    "user": {
+     "name": "sana.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.19",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "022016af-5262-56de-8b06-c17bc8ac1ba7",
+    "isotimestamp": "2026-12-16T04:13:00+00:00",
+    "timestamp": 1797394380,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "tarun.reddy@corp.example",
+    "user": {
+     "name": "tarun.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.20",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "51f5b7f9-5b32-fd97-d348-9d54a5b5c856",
+    "isotimestamp": "2026-12-16T04:58:00+00:00",
+    "timestamp": 1797397080,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.reddy@corp.example",
+    "user": {
+     "name": "zoya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "d1da1b4f-ebcb-bc51-a0d2-71d7cd834b0a",
+    "isotimestamp": "2026-12-16T03:48:00+00:00",
+    "timestamp": 1797392880,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "aarav.nair@corp.example",
+    "user": {
+     "name": "aarav.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.25",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "70833e8a-d9c5-78dd-0a39-b5c8faa241a6",
+    "isotimestamp": "2026-12-16T04:51:00+00:00",
+    "timestamp": 1797396660,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.nair@corp.example",
+    "user": {
+     "name": "bhavya.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "90393d58-cddd-a66c-7172-a5580112d3e1",
+    "isotimestamp": "2026-12-16T04:14:00+00:00",
+    "timestamp": 1797394440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "gita.nair@corp.example",
+    "user": {
+     "name": "gita.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.32",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a23d3955-e296-2ee0-87c8-8f4e57e9a372",
+    "isotimestamp": "2026-12-16T04:55:00+00:00",
+    "timestamp": 1797396900,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.nair@corp.example",
+    "user": {
+     "name": "jatin.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "7549a476-8dd4-5639-3a1c-07c97d4145ed",
+    "isotimestamp": "2026-12-16T03:45:00+00:00",
+    "timestamp": 1797392700,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.nair@corp.example",
+    "user": {
+     "name": "nisha.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.39",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "22607f88-7084-ddd8-cce2-b87712cf225d",
+    "isotimestamp": "2026-12-16T04:44:00+00:00",
+    "timestamp": 1797396240,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.nair@corp.example",
+    "user": {
+     "name": "om.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.40",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "6783e84f-0ebb-e4e8-9e68-b09dc6b2ada6",
+    "isotimestamp": "2026-12-16T04:58:00+00:00",
+    "timestamp": 1797397080,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.nair@corp.example",
+    "user": {
+     "name": "rahul.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.42",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "9f05049e-1673-db88-e37d-169ae895c151",
+    "isotimestamp": "2026-12-16T04:18:00+00:00",
+    "timestamp": 1797394680,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "sana.nair@corp.example",
+    "user": {
+     "name": "sana.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.43",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3e112fe6-acdb-1397-e904-c133ece43166",
+    "isotimestamp": "2026-12-16T03:36:00+00:00",
+    "timestamp": 1797392160,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.nair@corp.example",
+    "user": {
+     "name": "varun.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.46",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "2f6dc6a6-4227-ef62-ccfa-336812e1988d",
+    "isotimestamp": "2026-12-16T03:55:00+00:00",
+    "timestamp": 1797393300,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.nair@corp.example",
+    "user": {
+     "name": "yash.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.47",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "0913d536-d64f-fe41-ccea-934d08199946",
+    "isotimestamp": "2026-12-16T04:05:00+00:00",
+    "timestamp": 1797393900,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "aarav.patel@corp.example",
+    "user": {
+     "name": "aarav.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.49",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "9c606004-f53a-1344-df7e-44253aad711f",
+    "isotimestamp": "2026-12-16T04:53:00+00:00",
+    "timestamp": 1797396780,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.patel@corp.example",
+    "user": {
+     "name": "bhavya.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.51",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "77bf1bba-ba2c-c5ac-5c69-8554d1b5c55f",
+    "isotimestamp": "2026-12-16T04:17:00+00:00",
+    "timestamp": 1797394620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "chetan.patel@corp.example",
+    "user": {
+     "name": "chetan.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.52",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "fc848f79-e053-cffd-759b-be563fad6bbb",
+    "isotimestamp": "2026-12-16T04:30:00+00:00",
+    "timestamp": 1797395400,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.patel@corp.example",
+    "user": {
+     "name": "divya.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.53",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "ae6be47a-2421-fd8c-f04a-f44acbf4923b",
+    "isotimestamp": "2026-12-16T04:25:00+00:00",
+    "timestamp": 1797395100,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "gita.patel@corp.example",
+    "user": {
+     "name": "gita.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.56",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "269b79ab-5967-87a8-ff23-59a83c1cd078",
+    "isotimestamp": "2026-12-16T05:01:00+00:00",
+    "timestamp": 1797397260,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.patel@corp.example",
+    "user": {
+     "name": "jatin.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.59",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "408ac858-4ef9-9ef3-b848-4ea94d2e6a00",
+    "isotimestamp": "2026-12-16T04:29:00+00:00",
+    "timestamp": 1797395340,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "mohan.patel@corp.example",
+    "user": {
+     "name": "mohan.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.62",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "5a7e4dbc-949a-5ee0-4de2-7deb2dc220d3",
+    "isotimestamp": "2026-12-16T04:41:00+00:00",
+    "timestamp": 1797396060,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.patel@corp.example",
+    "user": {
+     "name": "nisha.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e5d1bb2c-469f-8c83-2cdc-1240e62bca97",
+    "isotimestamp": "2026-12-16T04:16:00+00:00",
+    "timestamp": 1797394560,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.patel@corp.example",
+    "user": {
+     "name": "om.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "485acab3-9a57-cce3-e491-18ed3349fd14",
+    "isotimestamp": "2026-12-16T03:33:00+00:00",
+    "timestamp": 1797391980,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.patel@corp.example",
+    "user": {
+     "name": "pooja.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "9352c7f7-e021-d1dc-d0fd-57c9cf396ff1",
+    "isotimestamp": "2026-12-16T04:53:00+00:00",
+    "timestamp": 1797396780,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.patel@corp.example",
+    "user": {
+     "name": "rahul.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.66",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "cbd7d4aa-6a0d-b8b0-dd01-8ce50eb4ea73",
+    "isotimestamp": "2026-12-16T04:12:00+00:00",
+    "timestamp": 1797394320,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "tarun.patel@corp.example",
+    "user": {
+     "name": "tarun.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.68",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a7729aa0-906b-6ef7-511f-d02eecdfbd22",
+    "isotimestamp": "2026-12-16T04:13:00+00:00",
+    "timestamp": 1797394380,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.patel@corp.example",
+    "user": {
+     "name": "varun.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.70",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "d732029a-c466-7357-878c-243524853cc2",
+    "isotimestamp": "2026-12-16T03:38:00+00:00",
+    "timestamp": 1797392280,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.patel@corp.example",
+    "user": {
+     "name": "yash.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.71",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a7c5be6e-198b-e250-79cb-a4698ee1be87",
+    "isotimestamp": "2026-12-16T05:01:00+00:00",
+    "timestamp": 1797397260,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.khan@corp.example",
+    "user": {
+     "name": "bhavya.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.75",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "8b13d905-0f67-0eca-1f49-f7d22257339b",
+    "isotimestamp": "2026-12-16T04:17:00+00:00",
+    "timestamp": 1797394620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "chetan.khan@corp.example",
+    "user": {
+     "name": "chetan.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "c772c444-ebe4-94e6-db0e-20b0bcdcfa9f",
+    "isotimestamp": "2026-12-16T04:42:00+00:00",
+    "timestamp": 1797396120,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.khan@corp.example",
+    "user": {
+     "name": "divya.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "66dfe31e-e9e5-5ffa-a53c-da47ce87481c",
+    "isotimestamp": "2026-12-16T04:20:00+00:00",
+    "timestamp": 1797394800,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "farhan.khan@corp.example",
+    "user": {
+     "name": "farhan.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.79",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4c67e570-4757-b10f-a488-a04b6cf4c2f0",
+    "isotimestamp": "2026-12-16T03:34:00+00:00",
+    "timestamp": 1797392040,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.khan@corp.example",
+    "user": {
+     "name": "harsh.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.81",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "98fbcb7e-9c39-b3cd-aeca-3c2e51dc540b",
+    "isotimestamp": "2026-12-16T03:48:00+00:00",
+    "timestamp": 1797392880,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.khan@corp.example",
+    "user": {
+     "name": "jatin.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.83",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "2eab07c9-7067-4db5-dd04-60ebc620f253",
+    "isotimestamp": "2026-12-16T03:58:00+00:00",
+    "timestamp": 1797393480,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "kavya.khan@corp.example",
+    "user": {
+     "name": "kavya.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.84",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b76325e2-aa54-729c-eb23-02dea464b625",
+    "isotimestamp": "2026-12-16T04:35:00+00:00",
+    "timestamp": 1797395700,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.khan@corp.example",
+    "user": {
+     "name": "nisha.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3b4c057e-985d-b3c4-8139-53eb22845588",
+    "isotimestamp": "2026-12-16T04:13:00+00:00",
+    "timestamp": 1797394380,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.khan@corp.example",
+    "user": {
+     "name": "om.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "8681a51c-22c4-76d2-f878-73857cc34d65",
+    "isotimestamp": "2026-12-16T05:00:00+00:00",
+    "timestamp": 1797397200,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.khan@corp.example",
+    "user": {
+     "name": "pooja.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.89",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "f50da545-7f0b-528b-d6ee-47a85a83bd61",
+    "isotimestamp": "2026-12-16T03:53:00+00:00",
+    "timestamp": 1797393180,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.khan@corp.example",
+    "user": {
+     "name": "rahul.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "742850f0-a732-82be-0a99-b2ddb02a3b27",
+    "isotimestamp": "2026-12-16T03:36:00+00:00",
+    "timestamp": 1797392160,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "uma.khan@corp.example",
+    "user": {
+     "name": "uma.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.93",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "f9125b64-620a-b0ff-6b4d-5b9d8a3d3a9d",
+    "isotimestamp": "2026-12-16T04:41:00+00:00",
+    "timestamp": 1797396060,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.khan@corp.example",
+    "user": {
+     "name": "varun.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.94",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e894d345-089d-77b3-c8b2-15ac9eeee2fe",
+    "isotimestamp": "2026-12-16T04:03:00+00:00",
+    "timestamp": 1797393780,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.khan@corp.example",
+    "user": {
+     "name": "zoya.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "bf0762fe-7935-56ef-003d-192193e497b7",
+    "isotimestamp": "2026-12-15T04:22:00+00:00",
+    "timestamp": 1797308520,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "aarav.reddy@corp.example",
+    "user": {
+     "name": "aarav.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.1",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3927d2ce-aa0b-cc3c-8b06-7af7cc1cf866",
+    "isotimestamp": "2026-12-15T03:39:00+00:00",
+    "timestamp": 1797305940,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.reddy@corp.example",
+    "user": {
+     "name": "bhavya.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.3",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "10db8d06-245f-fb65-ffd9-6a5238a22304",
+    "isotimestamp": "2026-12-15T04:04:00+00:00",
+    "timestamp": 1797307440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "chetan.reddy@corp.example",
+    "user": {
+     "name": "chetan.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "2d7ea28f-75d6-23f1-a96c-be5dd2670e4d",
+    "isotimestamp": "2026-12-15T04:38:00+00:00",
+    "timestamp": 1797309480,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.reddy@corp.example",
+    "user": {
+     "name": "divya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "40611c92-b3df-0515-2762-58c768f77840",
+    "isotimestamp": "2026-12-15T04:54:00+00:00",
+    "timestamp": 1797310440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "esha.reddy@corp.example",
+    "user": {
+     "name": "esha.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.6",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b1ec8c57-723a-4135-ff38-e6394a5e3677",
+    "isotimestamp": "2026-12-15T04:17:00+00:00",
+    "timestamp": 1797308220,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "farhan.reddy@corp.example",
+    "user": {
+     "name": "farhan.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.7",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b7daadc6-4e79-649f-2dad-8d829730ff8c",
+    "isotimestamp": "2026-12-15T04:37:00+00:00",
+    "timestamp": 1797309420,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "isha.reddy@corp.example",
+    "user": {
+     "name": "isha.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.10",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "c0cae261-b668-c911-0ab0-4a875dff24a9",
+    "isotimestamp": "2026-12-15T04:25:00+00:00",
+    "timestamp": 1797308700,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "kavya.reddy@corp.example",
+    "user": {
+     "name": "kavya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "720d7b54-c18b-bb5b-1476-e333121ea0e4",
+    "isotimestamp": "2026-12-15T03:55:00+00:00",
+    "timestamp": 1797306900,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "mohan.reddy@corp.example",
+    "user": {
+     "name": "mohan.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.14",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "d31d977d-c0b7-80f3-8304-d71522a1ca2e",
+    "isotimestamp": "2026-12-15T04:30:00+00:00",
+    "timestamp": 1797309000,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.reddy@corp.example",
+    "user": {
+     "name": "om.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "388059ea-170d-a6a5-1e3d-0f5d75bba463",
+    "isotimestamp": "2026-12-15T03:56:00+00:00",
+    "timestamp": 1797306960,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.reddy@corp.example",
+    "user": {
+     "name": "rahul.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b608029d-3328-76db-ae54-dd71d2f139fc",
+    "isotimestamp": "2026-12-15T04:44:00+00:00",
+    "timestamp": 1797309840,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "sana.reddy@corp.example",
+    "user": {
+     "name": "sana.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.19",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "cd4e0a7d-6156-840f-dde4-faf13f9f2b26",
+    "isotimestamp": "2026-12-15T04:55:00+00:00",
+    "timestamp": 1797310500,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.reddy@corp.example",
+    "user": {
+     "name": "yash.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.23",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b5e701d5-3357-4200-4aa1-fdc07069588e",
+    "isotimestamp": "2026-12-15T04:11:00+00:00",
+    "timestamp": 1797307860,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "asha.nair@corp.example",
+    "user": {
+     "name": "asha.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "1fdcd58d-a3a7-6e4e-dbae-00806f085306",
+    "isotimestamp": "2026-12-15T04:46:00+00:00",
+    "timestamp": 1797309960,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.nair@corp.example",
+    "user": {
+     "name": "bhavya.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "8427c6ef-34f7-e560-b71e-d3bfeaf8bf48",
+    "isotimestamp": "2026-12-15T04:57:00+00:00",
+    "timestamp": 1797310620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "esha.nair@corp.example",
+    "user": {
+     "name": "esha.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b219e502-ec81-cdb2-0e81-93fdde40af76",
+    "isotimestamp": "2026-12-15T03:37:00+00:00",
+    "timestamp": 1797305820,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.nair@corp.example",
+    "user": {
+     "name": "harsh.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "61460464-53de-9e36-086e-e8c7f96375f1",
+    "isotimestamp": "2026-12-15T04:04:00+00:00",
+    "timestamp": 1797307440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "kavya.nair@corp.example",
+    "user": {
+     "name": "kavya.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.36",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "1d4788c8-66c0-6d97-adcc-d681554b642f",
+    "isotimestamp": "2026-12-15T04:08:00+00:00",
+    "timestamp": 1797307680,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.nair@corp.example",
+    "user": {
+     "name": "laksh.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e3af4216-7f1d-edd1-c80d-a511c0182c67",
+    "isotimestamp": "2026-12-15T04:55:00+00:00",
+    "timestamp": 1797310500,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.nair@corp.example",
+    "user": {
+     "name": "nisha.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.39",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "c48cd379-456b-aa0c-786f-c8a023c3e69b",
+    "isotimestamp": "2026-12-15T03:42:00+00:00",
+    "timestamp": 1797306120,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.nair@corp.example",
+    "user": {
+     "name": "om.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.40",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4cce62af-a812-7933-26f7-8caaf1c443a3",
+    "isotimestamp": "2026-12-15T04:00:00+00:00",
+    "timestamp": 1797307200,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "7479bfc0-8f26-1941-b943-077911c5cd6e",
+    "isotimestamp": "2026-12-15T04:28:00+00:00",
+    "timestamp": 1797308880,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "sana.nair@corp.example",
+    "user": {
+     "name": "sana.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.43",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "93f72e77-6a52-ce18-21c8-be28b24e3a02",
+    "isotimestamp": "2026-12-15T03:51:00+00:00",
+    "timestamp": 1797306660,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "uma.nair@corp.example",
+    "user": {
+     "name": "uma.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.45",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "df995ccf-a50f-30bf-d7a0-b70c014483ca",
+    "isotimestamp": "2026-12-15T03:40:00+00:00",
+    "timestamp": 1797306000,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.nair@corp.example",
+    "user": {
+     "name": "varun.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.46",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "77c2a4b1-5303-73e1-1e19-e4e08a81ee34",
+    "isotimestamp": "2026-12-15T04:09:00+00:00",
+    "timestamp": 1797307740,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.nair@corp.example",
+    "user": {
+     "name": "yash.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.47",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "0a8d9088-191b-7733-fba2-bae95658fb0f",
+    "isotimestamp": "2026-12-15T04:02:00+00:00",
+    "timestamp": 1797307320,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "chetan.patel@corp.example",
+    "user": {
+     "name": "chetan.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.52",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "7e186655-f73b-5f6c-cda7-f29c2987ba97",
+    "isotimestamp": "2026-12-15T04:51:00+00:00",
+    "timestamp": 1797310260,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "isha.patel@corp.example",
+    "user": {
+     "name": "isha.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.58",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "97233fb4-ae1a-ddec-cd5a-eb36c9dad916",
+    "isotimestamp": "2026-12-15T04:34:00+00:00",
+    "timestamp": 1797309240,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.patel@corp.example",
+    "user": {
+     "name": "jatin.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.59",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "cab35eca-d614-f333-ac03-e0e3a708ace7",
+    "isotimestamp": "2026-12-15T04:21:00+00:00",
+    "timestamp": 1797308460,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.patel@corp.example",
+    "user": {
+     "name": "om.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "79b2c08a-cff8-d06d-e0d1-ea6c1c501826",
+    "isotimestamp": "2026-12-15T04:47:00+00:00",
+    "timestamp": 1797310020,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.patel@corp.example",
+    "user": {
+     "name": "pooja.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "2adbc858-5cc4-8530-26a1-a7cef52c49ae",
+    "isotimestamp": "2026-12-15T03:46:00+00:00",
+    "timestamp": 1797306360,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "tarun.patel@corp.example",
+    "user": {
+     "name": "tarun.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.68",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "90b4de21-745e-bf97-3ef1-9011f1ebd7ef",
+    "isotimestamp": "2026-12-15T03:55:00+00:00",
+    "timestamp": 1797306900,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.patel@corp.example",
+    "user": {
+     "name": "varun.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.70",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a1c5c6c6-b593-ac67-a942-0dfe4e2a5823",
+    "isotimestamp": "2026-12-15T04:03:00+00:00",
+    "timestamp": 1797307380,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "aarav.khan@corp.example",
+    "user": {
+     "name": "aarav.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "820bd17c-93a6-f289-eb02-1b3496698ca0",
+    "isotimestamp": "2026-12-15T03:35:00+00:00",
+    "timestamp": 1797305700,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.khan@corp.example",
+    "user": {
+     "name": "divya.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a617ad4d-6856-0e02-fa68-1a148c5770c9",
+    "isotimestamp": "2026-12-15T04:46:00+00:00",
+    "timestamp": 1797309960,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "farhan.khan@corp.example",
+    "user": {
+     "name": "farhan.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.79",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "d36c8d68-7eea-3e04-933d-e2fcd5601a4e",
+    "isotimestamp": "2026-12-15T04:52:00+00:00",
+    "timestamp": 1797310320,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.khan@corp.example",
+    "user": {
+     "name": "harsh.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.81",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "96578bb7-0db1-ed98-e857-b6194fdd63bf",
+    "isotimestamp": "2026-12-15T03:48:00+00:00",
+    "timestamp": 1797306480,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.khan@corp.example",
+    "user": {
+     "name": "jatin.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.83",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "1ccabc6e-4450-315b-78f9-721af6ae5b5b",
+    "isotimestamp": "2026-12-15T04:12:00+00:00",
+    "timestamp": 1797307920,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.khan@corp.example",
+    "user": {
+     "name": "laksh.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.85",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "78604927-8922-4691-c1cf-d0604766403f",
+    "isotimestamp": "2026-12-15T04:50:00+00:00",
+    "timestamp": 1797310200,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "mohan.khan@corp.example",
+    "user": {
+     "name": "mohan.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.86",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3d1c10db-c10d-ae44-d984-4c63abeab601",
+    "isotimestamp": "2026-12-15T04:44:00+00:00",
+    "timestamp": 1797309840,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.khan@corp.example",
+    "user": {
+     "name": "yash.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.95",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b42ab98f-e021-af0f-b440-8c87a5bf96d9",
+    "isotimestamp": "2026-12-15T04:07:00+00:00",
+    "timestamp": 1797307620,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.khan@corp.example",
+    "user": {
+     "name": "zoya.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "5c180868-1805-e69a-4f2b-2413394f5675",
+    "isotimestamp": "2026-12-14T04:06:00+00:00",
+    "timestamp": 1797221160,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "aarav.reddy@corp.example",
+    "user": {
+     "name": "aarav.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.1",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "2385e28f-c394-9286-a115-f523752e43a3",
+    "isotimestamp": "2026-12-14T03:41:00+00:00",
+    "timestamp": 1797219660,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "asha.reddy@corp.example",
+    "user": {
+     "name": "asha.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "357fe80e-d20a-a558-cb20-bbec8e7d6ed9",
+    "isotimestamp": "2026-12-14T04:32:00+00:00",
+    "timestamp": 1797222720,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "chetan.reddy@corp.example",
+    "user": {
+     "name": "chetan.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a1485790-f45b-6b78-1024-74995fd9333f",
+    "isotimestamp": "2026-12-14T04:44:00+00:00",
+    "timestamp": 1797223440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.reddy@corp.example",
+    "user": {
+     "name": "divya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "2cd81dfa-bd47-1475-0b53-6a391af25591",
+    "isotimestamp": "2026-12-14T04:39:00+00:00",
+    "timestamp": 1797223140,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.reddy@corp.example",
+    "user": {
+     "name": "laksh.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.13",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "36ca965d-1c72-f47d-034b-d1ba2368cc1b",
+    "isotimestamp": "2026-12-14T04:37:00+00:00",
+    "timestamp": 1797223020,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "sana.reddy@corp.example",
+    "user": {
+     "name": "sana.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.19",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "34aa14cd-e770-3783-a3b4-20cac4d8bfa3",
+    "isotimestamp": "2026-12-14T04:44:00+00:00",
+    "timestamp": 1797223440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "uma.reddy@corp.example",
+    "user": {
+     "name": "uma.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.21",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a2e9b4ae-eba4-2ef4-95e5-c182927255fb",
+    "isotimestamp": "2026-12-14T04:16:00+00:00",
+    "timestamp": 1797221760,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.reddy@corp.example",
+    "user": {
+     "name": "yash.reddy"
+    },
+    "access_device": {
+     "ip": "198.51.100.23",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "fd6bb14e-b6b7-8139-dca4-c955ac42e5f1",
+    "isotimestamp": "2026-12-14T04:27:00+00:00",
+    "timestamp": 1797222420,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.reddy@corp.example",
+    "user": {
+     "name": "zoya.reddy"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "61b1e221-e3c1-24cc-f4f0-cce1c975bc3e",
+    "isotimestamp": "2026-12-14T05:01:00+00:00",
+    "timestamp": 1797224460,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.nair@corp.example",
+    "user": {
+     "name": "harsh.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e1a0b6f7-d987-e542-3d2a-933cbaeca3bb",
+    "isotimestamp": "2026-12-14T04:56:00+00:00",
+    "timestamp": 1797224160,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.nair@corp.example",
+    "user": {
+     "name": "laksh.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "684ae995-fbd5-bef2-74a3-baf362a7ec8b",
+    "isotimestamp": "2026-12-14T03:55:00+00:00",
+    "timestamp": 1797220500,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.nair@corp.example",
+    "user": {
+     "name": "nisha.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.39",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "07d6cf67-baad-d497-b777-bc2c0f145b79",
+    "isotimestamp": "2026-12-14T04:44:00+00:00",
+    "timestamp": 1797223440,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.nair@corp.example",
+    "user": {
+     "name": "om.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.40",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "40ad6e56-2256-fb55-b4dc-b2234165fe57",
+    "isotimestamp": "2026-12-14T03:48:00+00:00",
+    "timestamp": 1797220080,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3b146860-5738-f44b-055b-61a789afd2d1",
+    "isotimestamp": "2026-12-14T04:50:00+00:00",
+    "timestamp": 1797223800,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "sana.nair@corp.example",
+    "user": {
+     "name": "sana.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.43",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "1ad7b6e8-294b-4c3b-8832-3c42144c7583",
+    "isotimestamp": "2026-12-14T04:16:00+00:00",
+    "timestamp": 1797221760,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "tarun.nair@corp.example",
+    "user": {
+     "name": "tarun.nair"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "89d504ec-a9da-6025-a662-7de80dabd684",
+    "isotimestamp": "2026-12-14T04:25:00+00:00",
+    "timestamp": 1797222300,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.nair@corp.example",
+    "user": {
+     "name": "varun.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.46",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e2bae757-e812-a8c9-c14c-5c8c4992559b",
+    "isotimestamp": "2026-12-14T04:23:00+00:00",
+    "timestamp": 1797222180,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.nair@corp.example",
+    "user": {
+     "name": "yash.nair"
+    },
+    "access_device": {
+     "ip": "198.51.100.47",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "11211ec7-bac6-f344-105e-742013f3fec6",
+    "isotimestamp": "2026-12-14T04:54:00+00:00",
+    "timestamp": 1797224040,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.patel@corp.example",
+    "user": {
+     "name": "bhavya.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.51",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "1847b6a3-e0c8-e114-ba72-b566fd430dcc",
+    "isotimestamp": "2026-12-14T04:28:00+00:00",
+    "timestamp": 1797222480,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.patel@corp.example",
+    "user": {
+     "name": "divya.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.53",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "abb44eb8-59ca-f2e7-cd88-fde335789b70",
+    "isotimestamp": "2026-12-14T04:29:00+00:00",
+    "timestamp": 1797222540,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "esha.patel@corp.example",
+    "user": {
+     "name": "esha.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.54",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "39277dbc-956b-0d3b-91d2-7ae616c51c27",
+    "isotimestamp": "2026-12-14T04:04:00+00:00",
+    "timestamp": 1797221040,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "gita.patel@corp.example",
+    "user": {
+     "name": "gita.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.56",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "5ed7eefa-406b-df33-bcb7-cb80c9b900b2",
+    "isotimestamp": "2026-12-14T04:05:00+00:00",
+    "timestamp": 1797221100,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "isha.patel@corp.example",
+    "user": {
+     "name": "isha.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.58",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "a60b7bb6-3956-d9c5-07b3-f86ec3c924da",
+    "isotimestamp": "2026-12-14T04:37:00+00:00",
+    "timestamp": 1797223020,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "jatin.patel@corp.example",
+    "user": {
+     "name": "jatin.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.59",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "5c73c32e-441e-7a5e-1162-3eae30d79739",
+    "isotimestamp": "2026-12-14T04:22:00+00:00",
+    "timestamp": 1797222120,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "nisha.patel@corp.example",
+    "user": {
+     "name": "nisha.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "f663cec7-fff9-5bdb-dec6-79e39c73d109",
+    "isotimestamp": "2026-12-14T04:01:00+00:00",
+    "timestamp": 1797220860,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "om.patel@corp.example",
+    "user": {
+     "name": "om.patel"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "515c9ac2-a189-027b-73f8-c133ce862449",
+    "isotimestamp": "2026-12-14T03:43:00+00:00",
+    "timestamp": 1797219780,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.patel@corp.example",
+    "user": {
+     "name": "rahul.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.66",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "e7152766-83c0-aaae-cfc1-bb99a72924b7",
+    "isotimestamp": "2026-12-14T04:17:00+00:00",
+    "timestamp": 1797221820,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "tarun.patel@corp.example",
+    "user": {
+     "name": "tarun.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.68",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "f2116a0e-e310-ad80-cdbb-091e6329d795",
+    "isotimestamp": "2026-12-14T03:35:00+00:00",
+    "timestamp": 1797219300,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.patel@corp.example",
+    "user": {
+     "name": "varun.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.70",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "14fbc00e-b949-3cb9-e6ce-7c19755f35fd",
+    "isotimestamp": "2026-12-14T03:36:00+00:00",
+    "timestamp": 1797219360,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "yash.patel@corp.example",
+    "user": {
+     "name": "yash.patel"
+    },
+    "access_device": {
+     "ip": "198.51.100.71",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "be0ed811-f2c4-9d4f-da6f-c85f82fbaf2a",
+    "isotimestamp": "2026-12-14T04:22:00+00:00",
+    "timestamp": 1797222120,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "aarav.khan@corp.example",
+    "user": {
+     "name": "aarav.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "d642e0f6-d3f9-9e2d-3d09-f26a297de107",
+    "isotimestamp": "2026-12-14T04:12:00+00:00",
+    "timestamp": 1797221520,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "bhavya.khan@corp.example",
+    "user": {
+     "name": "bhavya.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.75",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "6a80b076-f5d2-f5af-461d-b9611edb7001",
+    "isotimestamp": "2026-12-14T04:04:00+00:00",
+    "timestamp": 1797221040,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "divya.khan@corp.example",
+    "user": {
+     "name": "divya.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "1847a1f9-6862-51e8-b649-c3f5f127f9c7",
+    "isotimestamp": "2026-12-14T04:23:00+00:00",
+    "timestamp": 1797222180,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "harsh.khan@corp.example",
+    "user": {
+     "name": "harsh.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.81",
+     "location": {
+      "city": "Bengaluru",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "87c9617e-a87a-b585-7fe5-5e023e661e28",
+    "isotimestamp": "2026-12-14T04:38:00+00:00",
+    "timestamp": 1797223080,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "kavya.khan@corp.example",
+    "user": {
+     "name": "kavya.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.84",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "b12d7075-dc04-a8f5-2e78-73d061ca4ddf",
+    "isotimestamp": "2026-12-14T04:18:00+00:00",
+    "timestamp": 1797221880,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "laksh.khan@corp.example",
+    "user": {
+     "name": "laksh.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.85",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "20a807d3-5d6a-8dd8-c452-4d897e8d2132",
+    "isotimestamp": "2026-12-14T04:22:00+00:00",
+    "timestamp": 1797222120,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "rahul.khan@corp.example",
+    "user": {
+     "name": "rahul.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "4179d57b-a612-bdf4-4d04-40f3d9ac1a23",
+    "isotimestamp": "2026-12-14T04:41:00+00:00",
+    "timestamp": 1797223260,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "varun.khan@corp.example",
+    "user": {
+     "name": "varun.khan"
+    },
+    "access_device": {
+     "ip": "198.51.100.94",
+     "location": {
+      "city": "Pune",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "3adf4edf-2c70-2980-0101-eb4d3fb941d2",
+    "isotimestamp": "2026-12-14T04:23:00+00:00",
+    "timestamp": 1797222180,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "zoya.khan@corp.example",
+    "user": {
+     "name": "zoya.khan"
+    },
+    "access_device": {
+     "ip": "203.0.113.10",
+     "location": {
+      "city": "Hyderabad",
+      "country": "IN"
+     }
+    }
+   },
+   {
+    "txid": "c36fe688-c996-c130-02aa-93ce5803b278",
+    "isotimestamp": "2026-12-20T11:20:00+00:00",
+    "timestamp": 1797765600,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "denied",
+    "reason": "user_mistake",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   },
+   {
+    "txid": "e63f0079-0a13-79af-9b45-5447411bfbe3",
+    "isotimestamp": "2026-12-20T11:20:50+00:00",
+    "timestamp": 1797765650,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "denied",
+    "reason": "no_response",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   },
+   {
+    "txid": "53ba4376-ff62-5f89-f3b7-977f099b179f",
+    "isotimestamp": "2026-12-20T11:21:40+00:00",
+    "timestamp": 1797765700,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "denied",
+    "reason": "no_response",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   },
+   {
+    "txid": "d1a422cd-515a-a5a5-d936-d9c23a591ecd",
+    "isotimestamp": "2026-12-20T11:22:30+00:00",
+    "timestamp": 1797765750,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "denied",
+    "reason": "user_mistake",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   },
+   {
+    "txid": "5da7999d-f319-8dc2-4417-0bdce193357c",
+    "isotimestamp": "2026-12-20T11:23:20+00:00",
+    "timestamp": 1797765800,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "denied",
+    "reason": "no_response",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   },
+   {
+    "txid": "5a56652f-9e2a-1449-5fe9-03d14d33964b",
+    "isotimestamp": "2026-12-20T11:24:10+00:00",
+    "timestamp": 1797765850,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "denied",
+    "reason": "no_response",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   },
+   {
+    "txid": "1c38d14f-48b1-8872-60d4-88cc64f82b13",
+    "isotimestamp": "2026-12-20T11:25:00+00:00",
+    "timestamp": 1797765900,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "denied",
+    "reason": "user_mistake",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   },
+   {
+    "txid": "e8d738c5-0339-2b76-3a26-09d1f1588d40",
+    "isotimestamp": "2026-12-20T11:25:50+00:00",
+    "timestamp": 1797765950,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "denied",
+    "reason": "no_response",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   },
+   {
+    "txid": "a2c487bd-c19c-3e6c-691b-3fb2ad0072be",
+    "isotimestamp": "2026-12-20T11:28:00+00:00",
+    "timestamp": 1797766080,
+    "event_type": "authentication",
+    "factor": "duo_push",
+    "result": "success",
+    "reason": "user_approved",
+    "email": "pooja.nair@corp.example",
+    "user": {
+     "name": "pooja.nair"
+    },
+    "access_device": {
+     "ip": "192.0.2.66",
+     "location": {
+      "city": "Warsaw",
+      "country": "PL"
+     }
+    }
+   }
+  ]
+ }
+}

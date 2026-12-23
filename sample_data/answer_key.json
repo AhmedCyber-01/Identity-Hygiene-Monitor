@@ -1,0 +1,90 @@
+[
+ {
+  "check": "HY-01",
+  "user": "vikram.shetty@corp.example"
+ },
+ {
+  "check": "HY-01",
+  "user": "anita.bose@corp.example"
+ },
+ {
+  "check": "HY-01",
+  "user": "old.admin@corp.example"
+ },
+ {
+  "check": "HY-02",
+  "user": "temp.audit@corp.example"
+ },
+ {
+  "check": "HY-02",
+  "user": "dev.kulkarni@corp.example"
+ },
+ {
+  "check": "HY-02",
+  "user": "lab.user2@corp.example"
+ },
+ {
+  "check": "HY-03",
+  "user": "kiran.admin@corp.example"
+ },
+ {
+  "check": "HY-03",
+  "user": "ritu.sen@corp.example"
+ },
+ {
+  "check": "HY-03",
+  "user": "sam.george@corp.example"
+ },
+ {
+  "check": "HY-04",
+  "user": "svc-reports@corp.example"
+ },
+ {
+  "check": "HY-04",
+  "user": "svc-print@corp.example"
+ },
+ {
+  "check": "HY-05",
+  "user": "partner1_vendor.example#ext#@corp.example"
+ },
+ {
+  "check": "HY-05",
+  "user": "partner2_vendor.example#ext#@corp.example"
+ },
+ {
+  "check": "DT-01",
+  "user": "pooja.nair@corp.example"
+ },
+ {
+  "check": "DT-01",
+  "user": "rahul.nair@corp.example"
+ },
+ {
+  "check": "DT-02",
+  "user": "bhavya.patel@corp.example"
+ },
+ {
+  "check": "DT-02",
+  "user": "chetan.patel@corp.example"
+ },
+ {
+  "check": "DT-03",
+  "user": "zoya.patel@corp.example"
+ },
+ {
+  "check": "DT-03",
+  "user": null
+ },
+ {
+  "check": "DT-04",
+  "user": "sana.khan@corp.example"
+ },
+ {
+  "check": "DT-04",
+  "user": "tarun.khan@corp.example"
+ },
+ {
+  "check": "DT-05",
+  "user": "svc-reports@corp.example"
+ }
+]

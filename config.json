@@ -1,0 +1,15 @@
+{
+  "upn_suffix_map": {"corp.local": "corp.example"},
+  "service_account_prefixes": ["svc-", "svc_"],
+  "trusted_egress_ips": ["203.0.113.10", "203.0.113.20"],
+  "dormant_days": 90,
+  "guest_dormant_days": 60,
+  "service_password_days": 365,
+  "mfa_denied_pushes": 5,
+  "mfa_window_minutes": 10,
+  "travel_min_km": 500,
+  "travel_max_kmh": 900,
+  "spray_users": 8,
+  "spray_window_minutes": 30,
+  "typo_minutes": 10
+}

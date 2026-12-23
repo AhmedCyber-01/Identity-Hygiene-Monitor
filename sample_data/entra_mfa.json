@@ -1,0 +1,539 @@
+{
+ "value": [
+  {
+   "userPrincipalName": "aarav.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "asha.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "bhavya.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "chetan.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "divya.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "esha.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "farhan.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "gita.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "harsh.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "isha.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "jatin.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "kavya.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "laksh.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "mohan.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "nisha.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "om.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "pooja.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "rahul.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "sana.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "tarun.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "uma.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "varun.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "yash.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "zoya.reddy@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "aarav.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "asha.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "bhavya.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "chetan.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "divya.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "esha.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "farhan.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "gita.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "harsh.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "isha.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "jatin.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "kavya.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "laksh.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "mohan.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "nisha.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "om.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "pooja.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "rahul.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "sana.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "tarun.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "uma.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "varun.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "yash.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "zoya.nair@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "aarav.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "asha.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "bhavya.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "chetan.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "divya.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "esha.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "farhan.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "gita.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "harsh.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "isha.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "jatin.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "kavya.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "laksh.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "mohan.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "nisha.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "om.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "pooja.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "rahul.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "sana.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "tarun.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "uma.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "varun.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "yash.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "zoya.patel@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "aarav.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "asha.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "bhavya.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "chetan.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "divya.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "esha.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "farhan.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "gita.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "harsh.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "isha.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "jatin.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "kavya.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "laksh.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "mohan.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "nisha.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "om.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "pooja.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "rahul.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "sana.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "tarun.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "uma.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "varun.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "yash.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "zoya.khan@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "vikram.shetty@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "anita.bose@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "old.admin@corp.example",
+   "isAdmin": true,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "temp.audit@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "dev.kulkarni@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "lab.user2@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "kiran.admin@corp.example",
+   "isAdmin": true,
+   "isMfaRegistered": false
+  },
+  {
+   "userPrincipalName": "ritu.sen@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": false
+  },
+  {
+   "userPrincipalName": "sam.george@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": false
+  },
+  {
+   "userPrincipalName": "breakglass@corp.example",
+   "isAdmin": true,
+   "isMfaRegistered": true
+  },
+  {
+   "userPrincipalName": "meera.iyer@corp.example",
+   "isAdmin": false,
+   "isMfaRegistered": true
+  }
+ ]
+}

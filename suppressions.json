@@ -1,0 +1,6 @@
+[
+  {"check": "HY-02", "user": "breakglass@corp.example", "reason": "Emergency admin account, meant to stay unused", "owner": "IT Security", "expires": "2027-03-31"},
+  {"check": "HY-02", "user": "meera.iyer@corp.example", "reason": "On approved long leave", "owner": "HR", "expires": "2027-02-28"},
+  {"check": "HY-04", "user": "svc-backup@corp.example", "reason": "Password held in a vault, rotation agreed", "owner": "Infrastructure", "expires": "2027-01-31"},
+  {"check": "HY-02", "user": "dev.kulkarni@corp.example", "reason": "Was on a project abroad", "owner": "IT Security", "expires": "2026-10-31"}
+]
